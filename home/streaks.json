@@ -1,0 +1,50 @@
+{
+  "1": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/bronze.png",
+    "Title": "Beginner",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "pulse",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "glow"
+  },
+  "50": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/silver.png",
+    "Title": "Novice",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "shimmer",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "none"
+  },
+  "100": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/gold.png",
+    "Title": "Chad",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "glitter",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "pulse"
+  },
+  "365": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/obsidian.png",
+    "Title": "Addict",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "flame",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "shimmer"
+  },
+  "1000": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/diamond.png",
+    "Title": "No Life",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "rainbow",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "shimmer"
+  },
+  "5000": {
+    "Icon": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/icons/cosmic.png",
+    "Title": "Touching Grass",
+    "NumberTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Impact.ttf",
+    "NumberTitleEffects": "cosmic",
+    "DayTitleFont": "https://raw.githubusercontent.com/Enivzoy/extindex/main/assets/streaks/fonts/Arial.ttf",
+    "DayTitleEffects": "glitter"
+  }
+}

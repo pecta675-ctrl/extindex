@@ -1,0 +1,56 @@
+name: Sync Streak Assets
+
+on:
+  workflow_dispatch: # Allows manual trigger from the Actions tab
+  push:
+    paths:
+      - 'home/streaks.json' # Triggers whenever you update the config
+
+jobs:
+  sync-assets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout extindex
+        uses: actions/checkout@v4
+
+      - name: Setup Asset Directories
+        run: |
+          mkdir -p assets/streaks/fonts
+          mkdir -p assets/streaks/icons
+
+      - name: Download Fonts
+        run: |
+          # Grabbing free, open-source fonts from Google Fonts
+          # Teko is great for big bold numbers
+          curl -L -o assets/streaks/fonts/Teko.ttf "https://github.com/google/fonts/raw/main/ofl/teko/Teko%5Bwght%5D.ttf"
+          # Oswald for secondary text
+          curl -L -o assets/streaks/fonts/Oswald.ttf "https://github.com/google/fonts/raw/main/ofl/oswald/Oswald%5Bwght%5D.ttf"
+          # Roboto as a reliable fallback
+          curl -L -o assets/streaks/fonts/Roboto.ttf "https://github.com/google/fonts/raw/main/apache/roboto/static/Roboto-Regular.ttf"
+
+      - name: Download Icons
+        run: |
+          # Grabbing SVG icons from Twemoji (Twitter's open-source emoji repo)
+          curl -L -o assets/streaks/icons/bronze.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f949.svg"
+          curl -L -o assets/streaks/icons/silver.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f948.svg"
+          curl -L -o assets/streaks/icons/gold.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f947.svg"
+          curl -L -o assets/streaks/icons/obsidian.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f31a.svg"
+          curl -L -o assets/streaks/icons/diamond.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f48e.svg"
+          curl -L -o assets/streaks/icons/cosmic.svg "https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f680.svg"
+
+      - name: Commit and Push Assets
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          
+          # Only commit if there are changes
+          if git diff --staged --quiet; then
+            echo "No new assets to commit."
+          else
+            git commit -m "chore: sync streak fonts and icons"
+            git push
+          fi
